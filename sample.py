@@ -6,7 +6,7 @@ def add(a,b):
 def multiply(x, y):
     result = 0
     for i in range(y):
-        result = result + x
+        result = result - x
     return result
 
 def divide(a, b):
